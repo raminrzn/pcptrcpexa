@@ -1,0 +1,25 @@
+Package: pcptrcpexa
+Title: Prostate Cancer Prevention Trial Risk Calculator 2.0 (PCPTRC 2.0) - ModelsCloud Service
+Version: 0.1.0
+Authors@R: c(
+    person("Ramin", "Rezaeianzadeh", email = "raminrzn@student.ubc.ca",
+           role = c("aut", "cre")),
+    person("Donna P", "Ankerst", role = "ctb", comment = "PCPTRC 2.0 model and R function"),
+    person("Cleveland Clinic Quantitative Health Sciences", role = "cph",
+           comment = "riskcalc-website code"))
+Description: Probabilities of no cancer, low-grade and high-grade cancer if a
+    prostate biopsy were performed, from the Prostate Cancer Prevention Trial
+    Risk Calculator 2.0 core model (Ankerst et al., Urology 2014
+    <doi:10.1016/j.urology.2014.02.035>), using the authors' coefficients and
+    missing-input models from the riskcalc.org source
+    (ClevelandClinicQHS/riskcalc-website, commit eab09c0). For research and
+    education; not for direct clinical use.
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.0.0)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/raminrzn/pcptrcpexa
